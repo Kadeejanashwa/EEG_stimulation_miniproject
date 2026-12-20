@@ -35,8 +35,6 @@ Gaussian noise (standard deviation 5 µV) is added on top.
 
 ## Result
 
-![Simulated EEG and power spectrum](figures/simulated_eeg.png)
-
 - In the time domain, the signal looks irregular and noisy, and the individual
   rhythms cannot be seen by eye.
 - In the power spectrum, distinct peaks appear at 2, 6, 10 and 20 Hz, which are the
